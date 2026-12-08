@@ -2,7 +2,7 @@
 
 ### Cyber Security Enthusiast | Computer Engineering Student
 
-<img src="./assets/github-banner.png" width="100%" alt="Cyber Security Banner">
+<img src="./assets/github-banner.webp" width="100%" alt="Cyber Security Banner">
 
 ---
 
